@@ -1,34 +1,66 @@
-<?xml version="1.0"?>
-<flowgorithm fileversion="4.2">
+<?xml version='1.0' encoding='utf-8'?>
+<flowgorithm fileversion="3.0">
     <attributes>
-        <attribute name="name" value="school-bells"/>
-        <attribute name="authors" value="user"/>
-        <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-10 04:51:56 "/>
-        <attribute name="created" value="dXNlcjtXSU4tUlA3S0YwTDRLSVQ7MjAyNi0xMi0xMDsiMDQ6MjM6MjAgIjsyNjgw"/>
-        <attribute name="edited" value="dXNlcjtXSU4tUlA3S0YwTDRLSVQ7MjAyNi0xMi0xMDsiMDQ6NTE6NTYgIjsxOzI3OTg="/>
+        <attribute name="name" value="Расписание звонков" />
     </attributes>
     <function name="Main" type="None" variable="">
-        <parameters/>
+        <parameters />
         <body>
-            <declare name="startHour" type="Integer" array="False" size=""/>
-            <declare name="startMin" type="Integer" array="False" size=""/>
-            <declare name="duration" type="Integer" array="False" size=""/>
-            <declare name="startTotal" type="Integer" array="False" size=""/>
-            <declare name="endTotal" type="Integer" array="False" size=""/>
-            <declare name="endHour" type="Integer" array="False" size=""/>
-            <declare name="endMin" type="Integer" array="False" size=""/>
-            <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1095;&#1072;&#1089; &#1091;&#1088;&#1086;&#1082;&#1072;: &quot;" newline="True"/>
-            <input variable="startHour"/>
-            <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1084;&#1080;&#1085;&#1091;&#1090;&#1099; &#1085;&#1072;&#1095;&#1072;&#1083;&#1072; &#1091;&#1088;&#1086;&#1082;&#1072;: &quot;" newline="True"/>
-            <input variable="startMin"/>
-            <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1076;&#1083;&#1080;&#1090;&#1077;&#1083;&#1100;&#1085;&#1086;&#1089;&#1090;&#1100; &#1091;&#1088;&#1086;&#1082;&#1072; (&#1074; &#1084;&#1080;&#1085;&#1091;&#1090;&#1072;&#1093;): &quot;" newline="True"/>
-            <input variable="duration"/>
-            <assign variable="startTotal" expression="startHour * 60 + startMin"/>
-            <assign variable="endtotal" expression="startTotal + duration"/>
-            <assign variable="endHour" expression="endTotal / 60"/>
-            <assign variable="endMin" expression="endTotal % 60"/>
-            <output expression="&quot;&#1050;&#1086;&#1085;&#1077;&#1094; &#1091;&#1088;&#1086;&#1082;&#1072;: &quot; &amp; endHour &amp; &quot;:&quot; &amp; endMin" newline="True"/>
+            <declare name="h" type="Integer" array="False" size="" />
+            <declare name="m" type="Integer" array="False" size="" />
+            <declare name="lesson" type="Integer" array="False" size="" />
+            <declare name="pause" type="Integer" array="False" size="" />
+            <declare name="n" type="Integer" array="False" size="" />
+            <declare name="i" type="Integer" array="False" size="" />
+            <declare name="t" type="Integer" array="False" size="" />
+            <declare name="endT" type="Integer" array="False" size="" />
+            <declare name="startText" type="String" array="False" size="" />
+            <declare name="endText" type="String" array="False" size="" />
+            <input variable="h" />
+            <while expression="h &lt; 7 or h &gt; 12">
+                <output expression="&quot;Час от 7 до 12&quot;" newline="True" />
+                <input variable="h" />
+            </while>
+            <input variable="m" />
+            <while expression="m &lt; 0 or m &gt; 59">
+                <output expression="&quot;Минуты от 0 до 59&quot;" newline="True" />
+                <input variable="m" />
+            </while>
+            <input variable="lesson" />
+            <while expression="lesson &lt; 30 or lesson &gt; 90">
+                <output expression="&quot;Урок от 30 до 90 минут&quot;" newline="True" />
+                <input variable="lesson" />
+            </while>
+            <input variable="pause" />
+            <while expression="pause &lt; 5 or pause &gt; 30">
+                <output expression="&quot;Перемена от 5 до 30 минут&quot;" newline="True" />
+                <input variable="pause" />
+            </while>
+            <input variable="n" />
+            <while expression="n &lt; 1 or n &gt; 8">
+                <output expression="&quot;Уроков от 1 до 8&quot;" newline="True" />
+                <input variable="n" />
+            </while>
+            <assign variable="t" expression="h * 60 + m" />
+            <assign variable="i" expression="1" />
+            <assign variable="endT" expression="t + lesson" />
+            <if expression="t % 60 &lt; 10">
+                <then>
+                    <assign variable="startText" expression="Int(t / 60) &amp; &quot;:0&quot; &amp; t % 60" />
+                </then>
+                <else>
+                    <assign variable="startText" expression="Int(t / 60) &amp; &quot;:&quot; &amp; t % 60" />
+                </else>
+            </if>
+            <if expression="endT % 60 &lt; 10">
+                <then>
+                    <assign variable="endText" expression="Int(endT / 60) &amp; &quot;:0&quot; &amp; endT % 60" />
+                </then>
+                <else>
+                    <assign variable="endText" expression="Int(endT / 60) &amp; &quot;:&quot; &amp; endT % 60" />
+                </else>
+            </if>
+            <output expression="&quot;Урок &quot; &amp; i &amp; &quot;: &quot; &amp; startText &amp; &quot; - &quot; &amp; endText" newline="True" />
         </body>
     </function>
 </flowgorithm>
