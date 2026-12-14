@@ -1,80 +1,90 @@
-<?xml version='1.0' encoding='utf-8'?>
-<flowgorithm fileversion="3.0">
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
     <attributes>
-        <attribute name="name" value="Расписание звонков" />
+        <attribute name="name" value="&#1056;&#1072;&#1089;&#1087;&#1080;&#1089;&#1072;&#1085;&#1080;&#1077; &#1079;&#1074;&#1086;&#1085;&#1082;&#1086;&#1074;"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 05:48:15 "/>
+        <attribute name="created" value="RGp1bWFrdWxvdi1NdWhhbW1hZGE7UEMtMTQ7MjAyNi0xMi0xNDsiMDU6MzI6NTYgIjszNDk3"/>
+        <attribute name="edited" value="RGp1bWFrdWxvdi1NdWhhbW1hZGE7UEMtMTQ7MjAyNi0xMi0xNDsiMDU6NDg6MTUgIjsxOzM2MDc="/>
     </attributes>
     <function name="Main" type="None" variable="">
-        <parameters />
+        <parameters/>
         <body>
-            <declare name="h" type="Integer" array="False" size="" />
-            <declare name="m" type="Integer" array="False" size="" />
-            <declare name="length" type="Integer" array="False" size="" />
-            <declare name="pause" type="Integer" array="False" size="" />
-            <declare name="lessons" type="Integer" array="False" size="" />
-            <declare name="t" type="Integer" array="False" size="" />
-            <declare name="k" type="Integer" array="False" size="" />
-            <declare name="startText" type="String" array="False" size="" />
-            <declare name="endText" type="String" array="False" size="" />
-            <input variable="h" />
+            <declare name="h" type="Integer" array="False" size=""/>
+            <declare name="m" type="Integer" array="False" size=""/>
+            <declare name="length" type="Integer" array="False" size=""/>
+            <declare name="pause" type="Integer" array="False" size=""/>
+            <declare name="lessons" type="Integer" array="False" size=""/>
+            <declare name="t" type="Integer" array="False" size=""/>
+            <declare name="k" type="Integer" array="False" size=""/>
+            <declare name="startText" type="String" array="False" size=""/>
+            <declare name="endText" type="String" array="False" size=""/>
+            <output expression="&quot;&#1050;&#1086;&#1075;&#1076;&#1072; &#1085;&#1072;&#1095;&#1080;&#1085;&#1072;&#1077;&#1090;&#1089;&#1103; 1 &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
+            <input variable="h"/>
             <while expression="h &lt; 7 or h &gt; 12">
-                <output expression="&quot;Час от 7 до 12&quot;" newline="True" />
-                <input variable="h" />
+                <output expression="&quot;&#1063;&#1072;&#1089; &#1086;&#1090; 7 &#1076;&#1086; 12&quot;" newline="True"/>
+                <input variable="h"/>
             </while>
-            <input variable="m" />
+            <output expression="&quot;&#1050;&#1086;&#1075;&#1076;&#1072; &#1085;&#1072;&#1095;&#1080;&#1085;&#1072;&#1077;&#1090;&#1089;&#1103; 2 &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
+            <input variable="m"/>
             <while expression="m &lt; 0 or m &gt; 59">
-                <output expression="&quot;Минуты от 0 до 59&quot;" newline="True" />
-                <input variable="m" />
+                <output expression="&quot;&#1052;&#1080;&#1085;&#1091;&#1090;&#1099; &#1086;&#1090; 0 &#1076;&#1086; 59&quot;" newline="True"/>
+                <input variable="m"/>
             </while>
-            <input variable="length" />
+            <output expression="&quot;&#1050;&#1086;&#1075;&#1076;&#1072; &#1085;&#1072;&#1095;&#1080;&#1085;&#1072;&#1077;&#1090;&#1089;&#1103; 3 &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
+            <input variable="length"/>
             <while expression="length &lt; 30 or length &gt; 90">
-                <output expression="&quot;Урок от 30 до 90 минут&quot;" newline="True" />
-                <input variable="length" />
+                <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &#1086;&#1090; 30 &#1076;&#1086; 90 &#1084;&#1080;&#1085;&#1091;&#1090;&quot;" newline="True"/>
+                <input variable="length"/>
             </while>
-            <input variable="pause" />
+            <output expression="&quot;&#1050;&#1086;&#1075;&#1076;&#1072; &#1085;&#1072;&#1095;&#1080;&#1085;&#1072;&#1077;&#1090;&#1089;&#1103; 4 &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
+            <input variable="pause"/>
             <while expression="pause &lt; 5 or pause &gt; 30">
-                <output expression="&quot;Перемена от 5 до 30 минут&quot;" newline="True" />
-                <input variable="pause" />
+                <output expression="&quot;&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1085;&#1072; &#1086;&#1090; 5 &#1076;&#1086; 30 &#1084;&#1080;&#1085;&#1091;&#1090;&quot;" newline="True"/>
+                <input variable="pause"/>
             </while>
-            <input variable="lessons" />
+            <output expression="&quot;&#1050;&#1086;&#1075;&#1076;&#1072; &#1085;&#1072;&#1095;&#1080;&#1085;&#1072;&#1077;&#1090;&#1089;&#1103; 5 &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
+            <input variable="lessons"/>
             <while expression="lessons &lt; 1 or lessons &gt; 8">
-                <output expression="&quot;Уроков от 1 до 8&quot;" newline="True" />
-                <input variable="lessons" />
+                <output expression="&quot;&#1059;&#1088;&#1086;&#1082;&#1086;&#1074; &#1086;&#1090; 1 &#1076;&#1086; 8&quot;" newline="True"/>
+                <input variable="lessons"/>
             </while>
-            <assign variable="t" expression="h * 60 + m" />
+            <assign variable="t" expression="h * 60 + m"/>
             <for variable="k" start="1" end="lessons" direction="inc" step="1">
                 <if expression="t % 60 &lt; 10">
                     <then>
-                        <assign variable="startText" expression="Int(t / 60) &amp; &quot;:0&quot; &amp; t % 60" />
+                        <assign variable="startText" expression="Int(t / 60) &amp; &quot;:0&quot; &amp; t % 60"/>
                     </then>
                     <else>
-                        <assign variable="startText" expression="Int(t / 60) &amp; &quot;:&quot; &amp; t % 60" />
+                        <assign variable="startText" expression="Int(t / 60) &amp; &quot;:&quot; &amp; t % 60"/>
                     </else>
                 </if>
                 <if expression="(t + length) % 60 &lt; 10">
                     <then>
-                        <assign variable="endText" expression="Int((t + length) / 60) &amp; &quot;:0&quot; &amp; (t + length) % 60" />
+                        <assign variable="endText" expression="Int((t + length) / 60) &amp; &quot;:0&quot; &amp; (t + length) % 60"/>
                     </then>
                     <else>
-                        <assign variable="endText" expression="Int((t + length) / 60) &amp; &quot;:&quot; &amp; (t + length) % 60" />
+                        <assign variable="endText" expression="Int((t + length) / 60) &amp; &quot;:&quot; &amp; (t + length) % 60"/>
                     </else>
                 </if>
-                <output expression="&quot;Урок &quot; &amp; k &amp; &quot;: &quot; &amp; startText &amp; &quot; - &quot; &amp; endText" newline="True" />
-                <assign variable="t" expression="t + length" />
+                <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &quot; &amp; k &amp; &quot;: &quot; &amp; startText &amp; &quot; - &quot; &amp; endText" newline="True"/>
+                <assign variable="t" expression="t + length"/>
                 <if expression="k &lt; lessons">
                     <then>
                         <if expression="k == 3">
                             <then>
-                                <assign variable="t" expression="t + 2 * pause" />
+                                <assign variable="t" expression="t + 2 * pause"/>
                             </then>
                             <else>
-                                <assign variable="t" expression="t + pause" />
+                                <assign variable="t" expression="t + pause"/>
                             </else>
                         </if>
                     </then>
-                    <else />
+                    <else/>
                 </if>
             </for>
-            <output expression="&quot;Последний звонок: &quot; &amp; endText" newline="True" />
+            <output expression="&quot;&#1055;&#1086;&#1089;&#1083;&#1077;&#1076;&#1085;&#1080;&#1081; &#1079;&#1074;&#1086;&#1085;&#1086;&#1082;: &quot; &amp; endText" newline="True"/>
         </body>
     </function>
 </flowgorithm>
