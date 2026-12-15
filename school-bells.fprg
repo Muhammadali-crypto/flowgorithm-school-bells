@@ -1,90 +1,72 @@
 <?xml version="1.0"?>
 <flowgorithm fileversion="4.2">
     <attributes>
-        <attribute name="name" value="&#1056;&#1072;&#1089;&#1087;&#1080;&#1089;&#1072;&#1085;&#1080;&#1077; &#1079;&#1074;&#1086;&#1085;&#1082;&#1086;&#1074;"/>
-        <attribute name="authors" value=""/>
+        <attribute name="name" value="school-bells"/>
+        <attribute name="authors" value="user"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-14 05:48:15 "/>
-        <attribute name="created" value="RGp1bWFrdWxvdi1NdWhhbW1hZGE7UEMtMTQ7MjAyNi0xMi0xNDsiMDU6MzI6NTYgIjszNDk3"/>
-        <attribute name="edited" value="RGp1bWFrdWxvdi1NdWhhbW1hZGE7UEMtMTQ7MjAyNi0xMi0xNDsiMDU6NDg6MTUgIjsxOzM2MDc="/>
+        <attribute name="saved" value="2026-12-13 03:54:20 "/>
+        <attribute name="created" value="dXNlcjtXSU4tUlA3S0YwTDRLSVQ7MjAyNi0xMi0xMDsiMDQ6MjM6MjAgIjsyNjgw"/>
+        <attribute name="edited" value="dXNlcjtXSU4tUlA3S0YwTDRLSVQ7MjAyNi0xMi0xMzsiMDM6NTE6NDUgIjsxO3VzZXI7V0lOLVJQN0tGMEw0S0lUOzIwMjYtMTItMTM7IjAzOjQ5OjI4ICI7cmFzcGlzYW5pZS5mcHJnOzcxNjI="/>
+        <attribute name="edited" value="dXNlcjtXSU4tUlA3S0YwTDRLSVQ7MjAyNi0xMi0xMzsiMDM6NTQ6MjAgIjsyOzI3OTU="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
             <declare name="h" type="Integer" array="False" size=""/>
             <declare name="m" type="Integer" array="False" size=""/>
-            <declare name="length" type="Integer" array="False" size=""/>
+            <declare name="lesson" type="Integer" array="False" size=""/>
             <declare name="pause" type="Integer" array="False" size=""/>
-            <declare name="lessons" type="Integer" array="False" size=""/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
             <declare name="t" type="Integer" array="False" size=""/>
-            <declare name="k" type="Integer" array="False" size=""/>
+            <declare name="endT" type="Integer" array="False" size=""/>
             <declare name="startText" type="String" array="False" size=""/>
             <declare name="endText" type="String" array="False" size=""/>
-            <output expression="&quot;&#1050;&#1086;&#1075;&#1076;&#1072; &#1085;&#1072;&#1095;&#1080;&#1085;&#1072;&#1077;&#1090;&#1089;&#1103; 1 &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
             <input variable="h"/>
             <while expression="h &lt; 7 or h &gt; 12">
                 <output expression="&quot;&#1063;&#1072;&#1089; &#1086;&#1090; 7 &#1076;&#1086; 12&quot;" newline="True"/>
                 <input variable="h"/>
             </while>
-            <output expression="&quot;&#1050;&#1086;&#1075;&#1076;&#1072; &#1085;&#1072;&#1095;&#1080;&#1085;&#1072;&#1077;&#1090;&#1089;&#1103; 2 &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
             <input variable="m"/>
             <while expression="m &lt; 0 or m &gt; 59">
                 <output expression="&quot;&#1052;&#1080;&#1085;&#1091;&#1090;&#1099; &#1086;&#1090; 0 &#1076;&#1086; 59&quot;" newline="True"/>
                 <input variable="m"/>
             </while>
-            <output expression="&quot;&#1050;&#1086;&#1075;&#1076;&#1072; &#1085;&#1072;&#1095;&#1080;&#1085;&#1072;&#1077;&#1090;&#1089;&#1103; 3 &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
-            <input variable="length"/>
-            <while expression="length &lt; 30 or length &gt; 90">
+            <input variable="lesson"/>
+            <while expression="lesson &lt; 30 or lesson &gt; 90">
                 <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &#1086;&#1090; 30 &#1076;&#1086; 90 &#1084;&#1080;&#1085;&#1091;&#1090;&quot;" newline="True"/>
-                <input variable="length"/>
+                <input variable="lesson"/>
             </while>
-            <output expression="&quot;&#1050;&#1086;&#1075;&#1076;&#1072; &#1085;&#1072;&#1095;&#1080;&#1085;&#1072;&#1077;&#1090;&#1089;&#1103; 4 &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
             <input variable="pause"/>
             <while expression="pause &lt; 5 or pause &gt; 30">
                 <output expression="&quot;&#1055;&#1077;&#1088;&#1077;&#1084;&#1077;&#1085;&#1072; &#1086;&#1090; 5 &#1076;&#1086; 30 &#1084;&#1080;&#1085;&#1091;&#1090;&quot;" newline="True"/>
                 <input variable="pause"/>
             </while>
-            <output expression="&quot;&#1050;&#1086;&#1075;&#1076;&#1072; &#1085;&#1072;&#1095;&#1080;&#1085;&#1072;&#1077;&#1090;&#1089;&#1103; 5 &#1091;&#1088;&#1086;&#1082;?&quot;" newline="True"/>
-            <input variable="lessons"/>
-            <while expression="lessons &lt; 1 or lessons &gt; 8">
+            <input variable="n"/>
+            <while expression="n &lt; 1 or n &gt; 8">
                 <output expression="&quot;&#1059;&#1088;&#1086;&#1082;&#1086;&#1074; &#1086;&#1090; 1 &#1076;&#1086; 8&quot;" newline="True"/>
-                <input variable="lessons"/>
+                <input variable="n"/>
             </while>
             <assign variable="t" expression="h * 60 + m"/>
-            <for variable="k" start="1" end="lessons" direction="inc" step="1">
-                <if expression="t % 60 &lt; 10">
-                    <then>
-                        <assign variable="startText" expression="Int(t / 60) &amp; &quot;:0&quot; &amp; t % 60"/>
-                    </then>
-                    <else>
-                        <assign variable="startText" expression="Int(t / 60) &amp; &quot;:&quot; &amp; t % 60"/>
-                    </else>
-                </if>
-                <if expression="(t + length) % 60 &lt; 10">
-                    <then>
-                        <assign variable="endText" expression="Int((t + length) / 60) &amp; &quot;:0&quot; &amp; (t + length) % 60"/>
-                    </then>
-                    <else>
-                        <assign variable="endText" expression="Int((t + length) / 60) &amp; &quot;:&quot; &amp; (t + length) % 60"/>
-                    </else>
-                </if>
-                <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &quot; &amp; k &amp; &quot;: &quot; &amp; startText &amp; &quot; - &quot; &amp; endText" newline="True"/>
-                <assign variable="t" expression="t + length"/>
-                <if expression="k &lt; lessons">
-                    <then>
-                        <if expression="k == 3">
-                            <then>
-                                <assign variable="t" expression="t + 2 * pause"/>
-                            </then>
-                            <else>
-                                <assign variable="t" expression="t + pause"/>
-                            </else>
-                        </if>
-                    </then>
-                    <else/>
-                </if>
-            </for>
-            <output expression="&quot;&#1055;&#1086;&#1089;&#1083;&#1077;&#1076;&#1085;&#1080;&#1081; &#1079;&#1074;&#1086;&#1085;&#1086;&#1082;: &quot; &amp; endText" newline="True"/>
+            <assign variable="i" expression="1"/>
+            <assign variable="endT" expression="t + lesson"/>
+            <if expression="t % 60 &lt; 10">
+                <then>
+                    <assign variable="startText" expression="Int(t / 60) &amp; &quot;:0&quot; &amp; t % 60"/>
+                </then>
+                <else>
+                    <assign variable="startText" expression="Int(t / 60) &amp; &quot;:&quot; &amp; t % 60"/>
+                </else>
+            </if>
+            <if expression="endT % 60 &lt; 10">
+                <then>
+                    <assign variable="endText" expression="Int(endT / 60) &amp; &quot;:0&quot; &amp; endT % 60"/>
+                </then>
+                <else>
+                    <assign variable="endText" expression="Int(endT / 60) &amp; &quot;:&quot; &amp; endT % 60"/>
+                </else>
+            </if>
+            <output expression="&quot;&#1059;&#1088;&#1086;&#1082; &quot; &amp; i &amp; &quot;: &quot; &amp; startText &amp; &quot; - &quot; &amp; endText" newline="True"/>
         </body>
     </function>
 </flowgorithm>
